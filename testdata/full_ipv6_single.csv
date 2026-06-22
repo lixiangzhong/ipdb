@@ -1,0 +1,2 @@
+start_ip,end_ip,country,region,city,isp,asn
+::,ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff,ZZ,All IPv6,Everywhere,Example ISP,AS0

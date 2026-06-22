@@ -1,0 +1,4 @@
+end_ip,start_ip,city,country,asn,isp,region,ignored
+1.0.0.255,1.0.0.0,Brisbane,AU,AS13335,Cloudflare,Queensland,x
+2001:db8::ffff,2001:db8::,Example City,ZZ,AS64500,Example ISP,Example Region,x
+192.168.1.255,192.168.1.0,Private City,ZZ,AS0,Private ISP,Private Region,x

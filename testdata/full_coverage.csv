@@ -1,0 +1,7 @@
+start_ip,end_ip,country,region,city,isp,asn
+0.0.0.0,0.0.0.255,ZZ,Zero,Zero City,Zero ISP,AS0
+0.0.1.0,0.0.1.255,AU,Queensland,Brisbane,Cloudflare,AS13335
+0.0.2.0,255.255.255.255,AU,Queensland,Brisbane,Cloudflare,AS13335
+::,0:0:0:0:ffff:ffff:ffff:ffff,ZZ,IPv6 Zero,Zero City,Zero ISP,AS0
+0:0:0:1::,0:0:0:1:ffff:ffff:ffff:ffff,ZZ,IPv6 Rest,Rest City,Rest ISP,AS1
+0:0:0:2::,ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff,ZZ,IPv6 Rest,Rest City,Rest ISP,AS1

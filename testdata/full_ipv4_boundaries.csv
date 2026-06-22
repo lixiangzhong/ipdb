@@ -1,0 +1,5 @@
+start_ip,end_ip,country,region,city,isp,asn
+0.0.0.0,0.0.0.0,ZZ,First IPv4,First City,Edge ISP,AS0
+0.0.0.1,127.255.255.255,ZZ,Low IPv4,Low City,Edge ISP,AS1
+128.0.0.0,255.255.255.254,ZZ,High IPv4,High City,Edge ISP,AS2
+255.255.255.255,255.255.255.255,ZZ,Last IPv4,Last City,Edge ISP,AS3

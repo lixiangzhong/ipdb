@@ -1,0 +1,5 @@
+start_ip,end_ip,country,region,city,isp,asn
+::,0:0:0:0:ffff:ffff:ffff:ffff,ZZ,First IPv6 Hi64,First City,Edge ISP,AS0
+0:0:0:1::,7fff:ffff:ffff:ffff:ffff:ffff:ffff:ffff,ZZ,Low IPv6 Hi64,Low City,Edge ISP,AS1
+8000::,ffff:ffff:ffff:fffe:ffff:ffff:ffff:ffff,ZZ,High IPv6 Hi64,High City,Edge ISP,AS2
+ffff:ffff:ffff:ffff::,ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff,ZZ,Last IPv6 Hi64,Last City,Edge ISP,AS3
