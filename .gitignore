@@ -17,3 +17,5 @@ coverage.out
 *.log
 *.tmp
 *.ipdb
+cmd/
+*.mmdb
