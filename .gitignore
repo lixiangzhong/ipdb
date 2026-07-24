@@ -18,3 +18,7 @@ coverage.out
 *.tmp
 *.ipdb
 *.mmdb
+
+# Ignore everything under cmd/ except ipdbcli
+cmd/*
+!cmd/ipdbcli/
